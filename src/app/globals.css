@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --accent-start: #667eea;
+  --accent-end: #764ba2;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background: #fafafa;
+  color: #1a1a1a;
+}
